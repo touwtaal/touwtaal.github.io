@@ -1,0 +1,16 @@
+/* Compact, projection-readable Week 51 layouts; no change to other lesson boards. */
+.widget[id^="widget-h4-w51-"] .plain-text,
+.widget[id^="widget-th1b-w51-"] .plain-text { font-size: 24px; line-height: 1.38; }
+.widget[id^="widget-h4-w51-"] .widget-header > span,
+.widget[id^="widget-th1b-w51-"] .widget-header > span { font-size: 20px; }
+.widget[id^="widget-th1b-w51-h1-"] .instruction-task { font-size: 24px; line-height: 1.38; margin: 4px 0 12px; }
+.widget[id^="widget-th1b-w51-h1-"] .instruction-meta { gap: 12px; margin-bottom: 8px; }
+.widget[id^="widget-th1b-w51-h1-"] .instruction-meta span { font-size: 18px; }
+.widget[id^="widget-th1b-w51-h1-"] .instruction > p:not(.instruction-task) { margin: 8px 0; font-size: 18px; }
+.widget[id^="widget-th1b-w51-h1-"] .instruction .done { padding: 8px; }
+#widget-th1b-w51-toetsstof-3 .widget-header { min-height: 42px; padding-top: 9px; padding-bottom: 4px; }
+#widget-th1b-w51-toetsstof-3 .widget-body { padding: 0 16px 8px; }
+#widget-th1b-w51-toetsstof-3 .timer-widget { gap: 5px; }
+#widget-th1b-w51-toetsstof-3 .time-digits { font-size: 57px; letter-spacing: -1px; }
+#widget-th1b-w51-toetsstof-3 .timer-caption { font-size: 15px; }
+#widget-th1b-w51-toetsstof-3 .widget-actions button { padding: 6px 12px; }
